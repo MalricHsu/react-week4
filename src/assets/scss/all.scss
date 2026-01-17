@@ -1,0 +1,14 @@
+@import "bootstrap/scss/functions";
+@import "./variables";
+@import "./variables-dark";
+@import "bootstrap/scss/bootstrap.scss";
+
+/* 奶茶色漸層背景 */
+.bg-tea-gradient {
+  background: linear-gradient(135deg, #f7f3e8 0%, #d7c4bb 100%);
+  min-height: 100vh;
+}
+.bg-milk {
+  background-color: #f7f3e8;
+  min-height: 100vh;
+}
